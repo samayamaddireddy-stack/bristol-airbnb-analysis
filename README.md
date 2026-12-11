@@ -11,7 +11,7 @@ Which Bristol neighbourhoods command the highest prices once home size is accoun
 - **Source:** [Inside Airbnb](https://insideairbnb.com/get-the-data/), Bristol, England, scrape dated 22 September 2026.
 - **Files used:** detailed `listings`, `calendar` and `reviews` files.
 - **Size:** 2,932 listings, 1,070,180 calendar rows (2,932 listings x 365 days), 172,090 reviews.
-- **Price units:** prices are used exactly as published in the dataset. [CONFIRM the currency from Inside Airbnb's data notes before adding a symbol.]
+- **Price units:** nightly prices in pounds sterling (£). The dataset's $ sign is an export artifact, per Inside Airbnb's data dictionary.
 
 ## Tools
 
@@ -49,7 +49,7 @@ Reviewer names and review text were dropped before analysis and are not in this 
 **1. Home size, not location, drives apparent price premiums.**
 Nightly price correlates strongly with guest capacity (Spearman 0.67). Ranking neighbourhoods by raw nightly price puts large-home areas such as Horfield and Eastville near the top. Per guest, they are among the cheapest.
 
-| Neighbourhood | Median price per guest | Avg guests |
+| Neighbourhood | Median price per guest(£) | Avg guests |
 |---|---|---|
 | Clifton | 52.94 | 3.9 |
 | Hotwells & Harbourside | 51.00 | 4.2 |
@@ -101,4 +101,4 @@ Raw Inside Airbnb files are not included. Download them from the source above.
 
 ## Author
 
-Maddireddy Samaya | [GitHub](#)
+Maddireddy Samaya | [GitHub](https://github.com/samayamaddireddy-stack/bristol-airbnb-analysis)
